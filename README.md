@@ -3,16 +3,16 @@ Based on the MSP430 and STM32L microcontroller series, these development boards 
 
 ------
 
-![](C:\Users\13801\Documents\GitHub\LCD7SegDemoBoard\Pictures\0ee3c802-185a-4cbb-9df7-8c8dfd9f3de2.png)
+![0ee3c802-185a-4cbb-9df7-8c8dfd9f3de2](\LCD7SegDemoBoard\Pictures\0ee3c802-185a-4cbb-9df7-8c8dfd9f3de2.png)
 
-![1e13e669-5ea0-469a-9487-f0cce124a429](C:\Users\13801\Documents\GitHub\LCD7SegDemoBoard\Pictures\1e13e669-5ea0-469a-9487-f0cce124a429.png)
+![1e13e669-5ea0-469a-9487-f0cce124a429](\LCD7SegDemoBoard\Pictures\1e13e669-5ea0-469a-9487-f0cce124a429.png)
 
-![4b307624-907b-4afe-8297-2d930aeb3f7d](C:\Users\13801\Documents\GitHub\LCD7SegDemoBoard\Pictures\4b307624-907b-4afe-8297-2d930aeb3f7d.png)
+![4b307624-907b-4afe-8297-2d930aeb3f7d](\LCD7SegDemoBoard\Pictures\4b307624-907b-4afe-8297-2d930aeb3f7d.png)
 
-![56d1b31d-8223-4270-8bf8-613eb7fd13a4](C:\Users\13801\Documents\GitHub\LCD7SegDemoBoard\Pictures\56d1b31d-8223-4270-8bf8-613eb7fd13a4.png)
+![56d1b31d-8223-4270-8bf8-613eb7fd13a4](\LCD7SegDemoBoard\Pictures\56d1b31d-8223-4270-8bf8-613eb7fd13a4.png)
 
-![8759cc5c-455f-43b5-84d1-d20b836e0af5](C:\Users\13801\Documents\GitHub\LCD7SegDemoBoard\Pictures\8759cc5c-455f-43b5-84d1-d20b836e0af5.png)
+![8759cc5c-455f-43b5-84d1-d20b836e0af5](\LCD7SegDemoBoard\Pictures\8759cc5c-455f-43b5-84d1-d20b836e0af5.png)
 
-![d4c4b6c6-0301-4cb3-84e9-f1dd3c007302](C:\Users\13801\Documents\GitHub\LCD7SegDemoBoard\Pictures\d4c4b6c6-0301-4cb3-84e9-f1dd3c007302.png)
+![d4c4b6c6-0301-4cb3-84e9-f1dd3c007302](\LCD7SegDemoBoard\Pictures\d4c4b6c6-0301-4cb3-84e9-f1dd3c007302.png)
 
-![ed115049-29fe-4f56-b185-595e171fb141](C:\Users\13801\Documents\GitHub\LCD7SegDemoBoard\Pictures\ed115049-29fe-4f56-b185-595e171fb141.png)
+![ed115049-29fe-4f56-b185-595e171fb141](\LCD7SegDemoBoard\Pictures\ed115049-29fe-4f56-b185-595e171fb141.png)
